@@ -9,4 +9,8 @@ Additionally, I integrated pytest-html to generate automated test execution repo
 
 This project helped me understand how automation testing improves software reliability, maintainability and regression testing efficiency.
 
+#Report
+<img width="1892" height="716" alt="Screenshot 2026-12-03 011729" src="https://github.com/user-attachments/assets/6b8674d3-048a-47b1-acc1-5384dde8c1ea" />
+
+#Architecture
 <img width="862" height="731" alt="image" src="https://github.com/user-attachments/assets/56758ecd-9635-40d5-9379-b20ce57d06c1" />
